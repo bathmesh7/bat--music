@@ -1,0 +1,197 @@
+{
+    "songs": [
+        {
+            "id": "song_001",
+            "title": "Happy",
+            "artist": "Pharrell Williams",
+            "genre": "Pop",
+            "language": "en",
+            "emotionTags": [
+                "happy",
+                "energetic"
+            ],
+            "audioFeatures": {
+                "tempo": 160,
+                "energy": 0.9,
+                "valence": 0.95
+            },
+            "audioUrl": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3",
+            "imageUrl": "https://via.placeholder.com/300x300?text=Happy",
+            "lyrics": "[00:00.00]It might seem crazy what I'm 'bout to say\n[00:07.00]Sunshine she's here, you can take a break\n[00:12.00]I'm a hot air balloon that could go to space\n[00:17.00]With the air, like I don't care, baby, by the way\n[00:23.00]Because I'm happy"
+        },
+        {
+            "id": "song_002",
+            "title": "Someone Like You",
+            "artist": "Adele",
+            "genre": "Pop",
+            "language": "en",
+            "emotionTags": [
+                "sad",
+                "calm"
+            ],
+            "audioFeatures": {
+                "tempo": 67,
+                "energy": 0.3,
+                "valence": 0.2
+            },
+            "audioUrl": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-2.mp3",
+            "imageUrl": "https://via.placeholder.com/300x300?text=Someone+Like+You",
+            "lyrics": "[00:00.00]I heard that you're settled down\n[00:08.00]That you found a girl and you're married now\n[00:17.00]I heard that your dreams came true\n[00:22.00]Guess she gave you things, I didn't give to you"
+        },
+        {
+            "id": "song_003",
+            "title": "Shake It Off",
+            "artist": "Taylor Swift",
+            "genre": "Pop",
+            "language": "en",
+            "emotionTags": [
+                "happy",
+                "energetic"
+            ],
+            "audioFeatures": {
+                "tempo": 160,
+                "energy": 0.8,
+                "valence": 0.9
+            },
+            "audioUrl": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-3.mp3",
+            "imageUrl": "https://via.placeholder.com/300x300?text=Shake+It+Off",
+            "lyrics": "[00:00.00]I stay out too late\n[00:03.00]Got nothing in my brain\n[00:05.00]That's what people say, mm, mm\n[00:10.00]That's what people say, mm, mm\n[00:13.00]I go on too many dates\n[00:16.00]But I can't make 'em stay"
+        },
+        {
+            "id": "song_004",
+            "title": "Weightless",
+            "artist": "Marconi Union",
+            "genre": "Ambient",
+            "language": "instrumental",
+            "emotionTags": [
+                "calm",
+                "relaxed"
+            ],
+            "audioFeatures": {
+                "tempo": 60,
+                "energy": 0.2,
+                "valence": 0.5
+            },
+            "audioUrl": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-4.mp3",
+            "imageUrl": "https://via.placeholder.com/300x300?text=Weightless",
+            "lyrics": "[00:00.00][Instrumental]"
+        },
+        {
+            "id": "song_005",
+            "title": "Uptown Funk",
+            "artist": "Mark Ronson ft. Bruno Mars",
+            "genre": "Funk/Pop",
+            "language": "en",
+            "emotionTags": [
+                "energetic",
+                "happy"
+            ],
+            "audioFeatures": {
+                "tempo": 115,
+                "energy": 0.9,
+                "valence": 0.95
+            },
+            "audioUrl": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-5.mp3",
+            "imageUrl": "https://via.placeholder.com/300x300?text=Uptown+Funk",
+            "lyrics": "[00:00.00]This hit, that ice cold\n[00:02.00]Michelle Pfeiffer, that white gold\n[00:04.00]This one for them hood girls\n[00:06.00]Them good girls, straight masterpieces"
+        },
+        {
+            "id": "song_006",
+            "title": "The Scientist",
+            "artist": "Coldplay",
+            "genre": "Alternative",
+            "language": "en",
+            "emotionTags": [
+                "sad",
+                "calm"
+            ],
+            "audioFeatures": {
+                "tempo": 146,
+                "energy": 0.4,
+                "valence": 0.3
+            },
+            "audioUrl": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-6.mp3",
+            "imageUrl": "https://via.placeholder.com/300x300?text=The+Scientist",
+            "lyrics": "[00:00.00]Come up to meet you\n[00:03.00]Tell you I'm sorry\n[00:06.00]You don't know how lovely you are\n[00:13.00]I had to find you\n[00:16.00]Tell you I need you"
+        },
+        {
+            "id": "song_007",
+            "title": "Eye of the Tiger",
+            "artist": "Survivor",
+            "genre": "Rock",
+            "language": "en",
+            "emotionTags": [
+                "energetic",
+                "motivated"
+            ],
+            "audioFeatures": {
+                "tempo": 109,
+                "energy": 0.9,
+                "valence": 0.8
+            },
+            "audioUrl": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-7.mp3",
+            "imageUrl": "https://via.placeholder.com/300x300?text=Eye+Of+The+Tiger",
+            "lyrics": "[00:00.00]Rising up, back on the street\n[00:04.00]Did my time, took my chances\n[00:08.00]Went the distance, now I'm back on my feet\n[00:11.00]Just a man and his will to survive"
+        },
+        {
+            "id": "song_008",
+            "title": "Fix You",
+            "artist": "Coldplay",
+            "genre": "Alternative",
+            "language": "en",
+            "emotionTags": [
+                "sad",
+                "hopeful",
+                "calm"
+            ],
+            "audioFeatures": {
+                "tempo": 138,
+                "energy": 0.5,
+                "valence": 0.4
+            },
+            "audioUrl": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-8.mp3",
+            "imageUrl": "https://via.placeholder.com/300x300?text=Fix+You",
+            "lyrics": "        [00:00.00]When you try your best, but you don't succeed\n[00:09.00]When you get what you want, but not what you need\n[00:17.00]When you feel so tired, but you can't sleep\n[00:24.00]Stuck in reverse"
+        },
+        {
+            "id": "song_009",
+            "title": "Munbe Vaa",
+            "artist": "A.R. Rahman",
+            "genre": "Soundtrack",
+            "language": "ta",
+            "emotionTags": [
+                "romantic",
+                "calm",
+                "love"
+            ],
+            "audioFeatures": {
+                "tempo": 85,
+                "energy": 0.4,
+                "valence": 0.6
+            },
+            "audioUrl": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-9.mp3",
+            "imageUrl": "https://via.placeholder.com/300x300?text=Munbe+Vaa",
+            "lyrics": "[00:00.00]Munbe vaa en anbe vaa\n[00:05.00]Oone vaa uyire vaa\n[00:10.00]Munbe vaa en anbe vaa\n[00:15.00]Poo poovai poopoom poove"
+        },
+        {
+            "id": "song_010",
+            "title": "Tum Hi Ho",
+            "artist": "Arijit Singh",
+            "genre": "Bollywood",
+            "language": "hi",
+            "emotionTags": [
+                "sad",
+                "romantic",
+                "love"
+            ],
+            "audioFeatures": {
+                "tempo": 90,
+                "energy": 0.4,
+                "valence": 0.3
+            },
+            "audioUrl": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-10.mp3",
+            "imageUrl": "https://via.placeholder.com/300x300?text=Tum+Hi+Ho",
+            "lyrics": "[00:00.00]Hum tere bin ab reh nahi sakte\n[00:05.00]Tere bina kya wajood mera\n[00:10.00]Tujhse juda gar ho jaayenge\n[00:15.00]Toh khud se hi ho jaayenge juda"
+        }
+    ]
+}

@@ -1,0 +1,85 @@
+{
+    "singers": [
+        {
+            "id": "singer_001",
+            "name": "Taylor Swift",
+            "genre": [
+                "Pop",
+                "Country"
+            ],
+            "imageUrl": "https://via.placeholder.com/200x200?text=Taylor+Swift",
+            "popularity": 95
+        },
+        {
+            "id": "singer_002",
+            "name": "Adele",
+            "genre": [
+                "Pop",
+                "Soul"
+            ],
+            "imageUrl": "https://via.placeholder.com/200x200?text=Adele",
+            "popularity": 90
+        },
+        {
+            "id": "singer_003",
+            "name": "Ed Sheeran",
+            "genre": [
+                "Pop",
+                "Folk"
+            ],
+            "imageUrl": "https://via.placeholder.com/200x200?text=Ed+Sheeran",
+            "popularity": 92
+        },
+        {
+            "id": "singer_004",
+            "name": "BTS",
+            "genre": [
+                "K-Pop",
+                "Pop"
+            ],
+            "imageUrl": "https://via.placeholder.com/200x200?text=BTS",
+            "popularity": 98
+        },
+        {
+            "id": "singer_005",
+            "name": "Arijit Singh",
+            "genre": [
+                "Bollywood",
+                "Indian Pop"
+            ],
+            "imageUrl": "https://via.placeholder.com/200x200?text=Arijit+Singh",
+            "popularity": 94
+        },
+        {
+            "id": "singer_006",
+            "name": "Coldplay",
+            "genre": [
+                "Alternative",
+                "Rock"
+            ],
+            "imageUrl": "https://via.placeholder.com/200x200?text=Coldplay",
+            "popularity": 89
+        },
+        {
+            "id": "singer_007",
+            "name": "Bruno Mars",
+            "genre": [
+                "Pop",
+                "R&B",
+                "Funk"
+            ],
+            "imageUrl": "https://via.placeholder.com/200x200?text=Bruno+Mars",
+            "popularity": 93
+        },
+        {
+            "id": "singer_008",
+            "name": "Billie Eilish",
+            "genre": [
+                "Pop",
+                "Alternative"
+            ],
+            "imageUrl": "https://via.placeholder.com/200x200?text=Billie+Eilish",
+            "popularity": 91
+        }
+    ]
+}
